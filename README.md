@@ -23,32 +23,34 @@ Buscando **estancia académica de 6 meses** (primer semestre de 2027) como becar
 ## Proyectos destacados
 
 - **[Plataforma de Comercio Electrónico B2B](https://github.com/Eleazar-00/plataforma-ecommerce-b2b)** *(Desarrollo colaborativo)*  
-  Plataforma web para conectar fabricantes y proveedores con negocios mayoristas (registro de empresas, catálogo, compras y firma criptográfica de transacciones).  
-  `HTML5` `CSS3` `JavaScript (ES6+)` `Vite` `Supabase` `PostgreSQL` `Docker`
+  Plataforma web orientada a conectar fabricantes y proveedores con compradores mayoristas, con registro de empresas, catálogo de productos, flujos de compra, autenticación y firma criptográfica de transacciones.  
+**Tecnologías:** `HTML5` `CSS3` `JavaScript (ES6+)` `Vite` `Supabase` `PostgreSQL` `Docker` `Docker Compose`
 
 - **[Plataforma Web de Cifrado y Descifrado de Archivos](https://github.com/Eleazar-00/plataforma-cifrado-archivos)** *(Desarrollo individual)*  
-  Aplicación web con API REST en C# (.NET) para cifrar y descifrar imágenes y documentos mediante distintos mecanismos criptográficos y gestión de claves.  
-  `C#` `ASP.NET Core` `HTML5` `CSS3` `JavaScript` `AES` `RSA` `Triple DES` `RC2`
+  Aplicación web con API REST en C# (.NET) para cifrar y descifrar imágenes y documentos desde el explorador o arrastrando y soltando, con gestión de claves según el algoritmo.  
+**Tecnologías:** `C#` `ASP.NET Core Web API` `HTML5` `CSS3` `JavaScript`  
+**Criptografía:** Cifrado (`AES`, `Triple DES`, `RC2`, `RSA`) | Firma digital (`DSA`) | Acuerdo de claves (`ECDH`)
 
 - **[Sistema de Escritorio para Clínicas Veterinarias](https://github.com/Eleazar-00/sistema-clinica-veterinaria)** *(Proyecto académico)*  
-  Aplicación de escritorio para gestión de ventas, agenda de citas, emisión de recetas y generación de reportes.  
-  `C#` `SQL Server` `.NET Framework` `Windows Forms`
+ Aplicación de escritorio orientada a la operación diaria de clínicas veterinarias, con control de ventas, agenda de citas, emisión de recetas y generación de reportes.  
+**Tecnologías:** `C#` `.NET Framework (Windows Forms)` `SQL Server` `Microsoft ReportViewer (RDLC)`
 
 - **Plataforma Web de Juegos Interactivos con IA** *(Proyecto colaborativo — repositorio privado)*  
   Plataforma web interactiva desarrollada en equipo para una feria infantil, con juegos de gato, preguntas de cultura general y un juego de adivinación de personajes impulsado por inteligencia artificial.
 
 ---
 
-##Habilidades Técnicas
+## Habilidades Técnicas
 
-- **Fortalezas principales:** C#, HTML5, CSS3, SQL Server (consultas SQL, CRUD, diseño de tablas y procedimientos almacenados).
-- **Desarrollo y frameworks:** .NET Framework, Entity Framework, MVC, JavaScript, PHP; experiencia en proyectos con React, TypeScript y FastAPI.
-- **Bases de datos:** SQL Server, MySQL, PostgreSQL y Supabase.
-- **Herramientas y otros:** Git, GitHub, Visual Studio, Visual Studio Code, Python (básico), Docker / Docker Compose (básico).
+- **Fortalezas principales:** C#, HTML5, CSS3 y SQL Server (consultas SQL, CRUD, diseño de tablas y procedimientos almacenados).
+- **Desarrollo y frameworks:** .NET Framework, Entity Framework, ASP.NET Core Web API y MVC, JavaScript y PHP; experiencia práctica en proyectos con React, TypeScript y FastAPI.
+- **Bases de datos:** SQL Server, MySQL, PostgreSQL y Supabase (procedimientos almacenados y nociones básicas de triggers).
+- **Herramientas y complementos:** Git, GitHub, Visual Studio, Visual Studio Code, Python (básico) y Docker / Docker Compose (básico).
+- **Idiomas:** Español nativo | Inglés básico.
 
 ---
 
-##Contacto
+## Contacto
 
 - **Correo:** eleazarvaldez21@gmail.com
 - **GitHub:** [github.com/Eleazar-00](https://github.com/Eleazar-00)

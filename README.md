@@ -22,7 +22,7 @@ Buscando **estancia académica de 6 meses** (primer semestre de 2027) como becar
 
 ## Proyectos destacados
 
-- **[Plataforma de Comercio Electrónico B2B](https://github.com/Eleazar-00/plataforma-ecommerce-b2b)** *(Desarrollo individual)*  
+- **[Plataforma de Comercio Electrónico B2B](https://github.com/Eleazar-00/plataforma-ecommerce-b2b)** *(Desarrollo colaborativo)*  
   Plataforma web para conectar fabricantes y proveedores con negocios mayoristas (registro de empresas, catálogo, compras y firma criptográfica de transacciones).  
   `HTML5` `CSS3` `JavaScript (ES6+)` `Vite` `Supabase` `PostgreSQL` `Docker`
 
